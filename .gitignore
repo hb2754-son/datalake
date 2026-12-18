@@ -1,0 +1,6 @@
+# 가상환경, 접속 정보, 임시 파일은 올리지 않는다
+.venv/
+__pycache__/
+credentials.toml
+*.tmp
+~$*
